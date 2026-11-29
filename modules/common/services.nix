@@ -18,9 +18,10 @@
 			};
 
 			autoLogin = {
-				enable = false;
+				enable = true;
 				user = "matty";
 			};
+			defaultSession = "plasma";
 		};
 
 		# Enable the OpenSSH daemon.
