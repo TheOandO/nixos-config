@@ -50,6 +50,7 @@
 		protonplus
 		goverlay
 		mangohud    	
+		claude-code
 	];
 
 	programs = {

@@ -21,7 +21,7 @@
 				enable = true;
 				user = "matty";
 			};
-			defaultSession = "plasma";
+			# defaultSession = "plasma";
 		};
 
 		# Enable the OpenSSH daemon.
