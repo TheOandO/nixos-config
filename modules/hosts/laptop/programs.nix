@@ -20,7 +20,7 @@
 		moonlight-qt
 		appimage-run
 		file-roller
-
+		rpi-imager
 		#Icon theme
 		papirus-icon-theme
 		
