@@ -23,6 +23,8 @@
 		rpi-imager
 		#Icon theme
 		papirus-icon-theme
+		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+
 		
 	];
 

@@ -21,7 +21,6 @@
 		pear-desktop
 		ungoogled-chromium
 		inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
-		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 		vesktop
 		vscode-fhs
 		libreoffice-stable
@@ -34,7 +33,6 @@
 		gptfdisk
 		woeusb
 		kdePackages.filelight
-
 
 		# Fish shell plugins
 	    fishPlugins.tide
@@ -50,7 +48,6 @@
 		protonplus
 		goverlay
 		mangohud    	
-		claude-code
 	];
 
 	programs = {
@@ -84,13 +81,6 @@
 				obs-vkcapture
 			];
 		};
-
-# 		dconf.profiles.user.databases = [
-# 		{
-# 			settings."org/gnome/desktop/interface" = {
-# 				color-scheme = "prefer-dark";
-# 			};
-# 		}];
 
 		steam = {
 			enable = true; # Master switch, already covered in in>

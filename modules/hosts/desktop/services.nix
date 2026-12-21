@@ -15,7 +15,7 @@
 				"/etc/xdg"
 		];
 		sessionVariables = {
-			XDG_MENU_PREFIX = "plasma-";
+# 			XDG_MENU_PREFIX = "plasma-";
 		};
 	};
 
@@ -56,7 +56,7 @@
 
 		sunshine = {
 			enable = true;
-			autoStart = true;
+			autoStart = false;
 			capSysAdmin = true; # only needed for Wayland -- omit this when using with Xorg
 			openFirewall = true;
 		};

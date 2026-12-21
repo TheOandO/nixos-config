@@ -30,10 +30,10 @@
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 
-		hyprmod = {
-			url = "github:BlueManCZ/hyprmod";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
+# 		hyprmod = {
+# 			url = "github:BlueManCZ/hyprmod";
+# 			inputs.nixpkgs.follows = "nixpkgs";
+# 		};
 
 		creamlinux-installer = {
 		      type = "github";
@@ -59,7 +59,7 @@
 		dolphin-overlay,
 		freesmlauncher,
 		compose2nix,
-		hyprmod,
+# 		hyprmod,
 		qylock,
 		...
 	} @ inputs:
