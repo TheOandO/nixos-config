@@ -5,7 +5,7 @@
         pam = {
             services = {
                 login.fprintAuth = false;
-                hyprland.enableGnomeKeyring = true;
+#                 hyprland.enableGnomeKeyring = true;
             };
         };
         polkit.enable = true;

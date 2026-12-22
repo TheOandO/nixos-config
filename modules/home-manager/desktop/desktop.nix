@@ -79,6 +79,7 @@
 		};
 		portal = {
 			enable = true;
+			config.common.default = "*";
 			extraPortals = with pkgs; [
 				kdePackages.xdg-desktop-portal-kde
 			];
