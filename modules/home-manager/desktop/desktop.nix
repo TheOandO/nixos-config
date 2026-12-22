@@ -7,7 +7,6 @@
 		enable = true;
 	};
 	xdg = {
-		config.common.default = "*";
 		configFile."mimeapps.list".force = true;
 		mimeApps = {
 			enable = true;
