@@ -35,6 +35,7 @@
 		libsForQt5.qt5ct
 		libsForQt5.qtstyleplugin-kvantum
 
+		lmms-full
 		kurve
 		cava
 	  	(python3.withPackages (ps: with ps; [
